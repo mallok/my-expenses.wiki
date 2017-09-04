@@ -28,10 +28,10 @@ For this project we are going to use JWT.
 
 ***
 
-**Description:** Update password
-**Route:** /api/users/:id
-**Method:** PUT
-**Payload:**
+**Description:** Update password   
+**Route:** /api/users/:id    
+**Method:** PUT   
+**Payload:**    
 ```
 {
     currentpassword: 'currentpwd',
