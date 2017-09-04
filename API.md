@@ -59,3 +59,50 @@ For this project we are going to use JWT.
 }
 ```
 
+***    
+
+## Expenses
+**Description:** Create an expense.  
+**Route:** /api/expenses    
+**Method:** POST   
+**Payload:**    
+```
+{
+    name: 'Coffe',
+    amount: 4.5,
+    date: 123123231, //timestamp
+    labels: [
+        'Coffe',
+        'Personal'
+    ]
+}
+```
+***     
+
+**Description:** Update an expense.  
+**Route:** /api/expenses/:id    
+**Method:** PUT   
+**Payload:**    
+```
+{
+    name: 'Coffe',
+    amount: 4.5,
+    date: 123123231, //timestamp
+    labels: [
+        'Coffe',
+        'Personal'
+    ]
+}
+```
+
+***     
+
+**Description:** Get an expense.  
+**Route:** /api/expenses/:id    
+**Method:** GET   
+
+***
+
+**Description:** Get a list of expenses by a date range and by any label (optional).  
+**Route:** /api/expenses/:from/:to/?:lab    
+**Method:** GET   
