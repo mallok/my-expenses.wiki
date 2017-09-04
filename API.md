@@ -39,3 +39,23 @@ For this project we are going to use JWT.
     newpasswordconfirm: 'newpassword'
 }
 ```
+
+***
+
+**Description:** Get a particular user. Accessible for admin level only.  
+**Route:** /api/users/:id    
+**Method:** GET   
+
+***
+
+**Description:** Login to get a token which will be use to all private resources.  
+**Route:** /api/users/login    
+**Method:** POST   
+**Payload:**    
+```
+{
+    email: 'user@domain.com',
+    password: 'password'
+}
+```
+
